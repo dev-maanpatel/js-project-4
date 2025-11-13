@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tic Tac Toe Game</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/css/style.css"/>
+</head>
+<body>
+  <div class="game-wrapper text-center">
+    <h1 class="game-heading mb-3">🎮 Tic Tac Toe Game</h1>
+
+    <div class="info-panel mb-4">
+      <h4 class="turn-status mb-2">
+        It's <span id="currentTurn" class="fw-bold text-light h3"></span>'s turn
+      </h4>
+
+      <div class="score-section d-flex justify-content-center align-items-center gap-4">
+        <div class="score-box d-flex flex-column align-items-center">
+          <h5 class="score-label text-info">Player X</h5>
+          <span id="playerXScore" class="score-value h4 fw-bold">0</span>
+        </div>
+        <div class="score-box d-flex flex-column align-items-center">
+          <h5 class="score-label text-danger">Player O</h5>
+          <span id="playerOScore" class="score-value h4 fw-bold">0</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="board-grid d-flex flex-wrap justify-content-center align-items-center">
+      <button class="tile" id="player1"></button>
+      <button class="tile" id="player2"></button>
+      <button class="tile" id="player3"></button>
+      <button class="tile" id="player4"></button>
+      <button class="tile" id="player5"></button>
+      <button class="tile" id="player6"></button>
+      <button class="tile" id="player7"></button>
+      <button class="tile" id="player8"></button>
+      <button class="tile" id="player9"></button>
+    </div>
+
+    <button class="reset-btn btn mt-4" id="resetButton">🔄 Restart Match</button>
+  </div>
+
+  <script src="./assets/js/jquery.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="./assets/js/script.js"></script>
+</body>
+</html>
